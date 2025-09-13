@@ -1,0 +1,86 @@
+<html>
+    <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <style>
+.header{
+background-color:violet;
+color:white;
+text-align:left;
+padding:30px;
+align-items:center;
+font-size:25px;
+border-radius:10px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+font-size:25px
+}
+.header h2{
+    margin:0;
+    font-size:26px;
+    line-height:1.4em;
+}
+.container{
+    background-color:white;
+    padding:20px;
+    border-radius:15px;
+    margin-top:-20px;
+}
+.container h3{
+    color:white;
+    font-size:18px;
+    margin-bottom:20px;
+}
+.store{
+    display:flex;
+    align-items:center;
+    margin-bottom:20px;
+}
+.store img{
+    width:40px;
+    height:40px;
+    margin-right:50px;
+    border-radius:8px;
+}
+.heading{
+    color:pink;
+    text-align:left;
+}
+
+    </style>
+    <div class="header">
+        <div class="d-flex">
+                <h2>Shop in<br>your<br>favourite<br>stores</h2>
+            <img src="https://i.pinimg.com/1200x/7c/75/37/7c7537451691dcc32f6b5d0dabc64ec2.jpg" width="100px">
+        </div>
+        </div>
+        <h3 class="heading">Select your store with one click</h3>
+        <div class="container">
+                    <div class="store">
+                        <img src="https://media.licdn.com/dms/image/v2/D4D12AQF083mMinXCtQ/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1686067344413?e=2147483647&v=beta&t=nm30MQ8OI-9VSUXR95shyABNZfOmt-f5f9R4zf9_yeU" width="200px" alt="Amazon">
+                        <div class="store-info">
+                                <p><b>Amazon</b><br>online Shopping Free Shipping & Cash on Delivery</p>
+                    </div>
+            </div>
+            <div class="IKEA">
+                <div class="d-flex">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgjEDY7NcwQAPHs78e0gSfxiCo8jcZrD8ZbQ&s" width="100px">                   
+                     <div class="store-info">
+                        <p><b>IKEA</b><br>Explore our furniture & home furnishing <br>range.IKEA is a global leader</p>
+                    </div>
+                </div>
+            <div class="store">
+                <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxISEhUSEhIVFRUVFxcXFxcXFxcXFxUVFxcXFxcXFxUYHSggGBolHRUVITEhJSkrLi4uFx8zODMtNygtLisBCgoKDg0OFRAQFSsdFR0rLSsrLSstLS0rLSstLS0tLSstKy0tLTc3LSstNzc3LSsrNzctKzcrKysrLS0rKysrK//AABEIAOEA4QMBIgACEQEDEQH/xAAcAAEBAAIDAQEAAAAAAAAAAAAAAQIHBQYIBAP/xABAEAACAQMCAwUEBQoFBQAAAAAAAQIDBBESIQUGMQcTQVFhCCJxgRQyQlKRFSNigqGxsrPB8CQzY5KiQ3KTw9H/xAAXAQEBAQEAAAAAAAAAAAAAAAAAAQID/8QAGBEBAQEBAQAAAAAAAAAAAAAAAAERQTH/2gAMAwEAAhEDEQA/ANKDARGbdFQGSAUhchgRAZDRAyVkZQICkKAGSIMqwARQIAAAEBSZLggqKgCCNKykyMgVMqIwiwZZKY6fQFGJGVAiIgwCKIAFiURMlBAbBANRcgAqhAAhkpCsAEQgorKARRgBlKZLkiBILkhQiqIrYADILp9f3gajHBAAQLggIoGBkqBCkIURWRlYBgZIhopCkAAAqAAJooBAqsAFiCZckYChQGhpgUZAirn+9gMgYMMlGAKkCAokVAAQRsoIMZVggRQBSIUikGAQAgwAAYRRSFRGQVgYIUZAhSRoRSAoFIEUZb+oIQmiAAAAwEQoI0NSrkDBCAMAFAIpAAAJQBGUIAAKAAABgACgCCoEBdaVFIgxBlq/vAJl+YKMUCpkJU4ABMEAcpyxeW1G5p1LyjKvQjlypxeNTw9OfNKWHjO+Pk/QnOXCuBWNvCtc8PpKnUnGlmnSjqi5QnNN6WnjEHut+hlLXmcM3bedl/DOJUHccGuNMl/05SlOnqxnTNT/ADlKXq8/DxNM8QsqlCpOjWg4VKcnGUX1TX7/AIrZlNfOABACALQABAAO88e7OKltwyhxJV4zjVjSnOno0uCrLMcSy9XWKey6hHRgGQCghQGAwVLPTr/exVEDuFp2YcXqU1UjZTSaylKdOEmn+hKSa+Dwda4rwytbVHSuKU6VRdYzWHjwa816rYkWPlBAyipFMclKr9NPoDHWAMckCQyZxDIGQBlTjlpebS/Fo9C+0QscMoLyuqf8muefbP8AzIf98f4kemO2rl66vrKlRtKXeVI3MJtaoRxBUq0W8zaXWUfxJWa1H2FcQqU+LU6cG9FaFSNReDUYSqRbXmpRW/q/M5P2ibOEL+jVjhSq0Frx4uE5JSfrjC/VR3bsk7OpcNU7y8x38oOKhH3lRp9ZZa+tN4XTol45NPdpvM/5Rv6lZJqnBKlSTWJd3BveSfRuTk8eGUgOqFOT4Fy9dXsnC1oTquKzLStop9NUm0lnDxl74Z+HF+E17Wo6NxSnSqJZ0zWNn0a8GtnuttmVXxg5bjnLV5ZqnK6oTpRqrMG8NS2T6xbw8NbPc+/s2oUKnE7WncU41aVSbg4SzhuUZKLeHviWkajrQNm9ufKltY17eVrSVKNaE9UU246qbjuk3ttNbLbb4nT+VeUbviMpxtaeru46pNyUYrOdMdT+08PC9GNHAyPQPPu3K1sv9CxX/GmaFvrKrRk6danOnNdY1IuEl8YyWTf3ahHTy3QXlCzX4Rj/APCDz2Ds9zyHeU+HLic1BUJaWouT7zROSjCenGNLbXjnDTPg5X5YuuIVXStaetpZlJvTCCfRyk+nourw8IDhwdn5u5DvuG4dxTTpvGKtPMqeX9lyaTT9Gl6HA8OsKtxVhRowlUqVHiMIrLb/AKJLLbeySbCvmNjdg/BoXHEtdSKlG3pSqxzuu81RhDb01SkvWKOO4/2WcTtKKrzpRqRw3NUZOpKml4zSXTrvHKWDtHs4VV9MuY+dBP8A21En/Ei8R+Hax2g3q4jUoW1xUo0rZqCVOWnXNRTnKf3t3jS8r3emTW/GOL17up31zVnVqYxqm84is4il0ist7Lbd+Z2Pnvg1zV4reqlQrVf8RN/m6c59feX1U/Bo6rd2lSlN06tOdOcfrQnFwlHKTWYyw1s0/mIsfiAAtVAIF0TIMwNVggVMgtQAYZFWE9LUvJp/g8nq/tF5mrWHD3d0IwlNOmsTTccTeM4i0+rXieTmj0xzfD6Xy05Lq7ShW/8AH3dV/siyMVq/hPbPxKncd7XnGrRb9+ioRilHx7uSWpS+La8zuHbZytb3FnHi1tFKaVOVRxX+dRqaVGckuso6o7+TeeixohLOy6+S8X5Hpbm6H0Tlp0q20o2lGi1/qNQhj5P9xaPs5R4RUsOE29K2pp163dSm8dJ1nF1akn4qENWM9dEUdB9pK9pSq2lGOHVhGpOb8Ywm4qCfnlwk/THqbH5s5nnZ8IV7bwjUfd0dOp+7FVFGKm0vrJOUdtviebeIWN/dU6vEqtOrVhKbVSu1mOvZfKK2jstK2XoRG+u1a17234XDTq1X9rHDWU1KE85Xltufb2g8vwlX4dc0qUFOnfUFOcYpS7qTaw2lutWnr5nO21hC6o8PrN5VLu7iP6TdvOEf5ufkcnQuqNw6kItS7iqoT/RqxVOqvmtcCDTXtK7zsEt3i428d3Qwd95I4ZT4Ta2dm1+fuZvvGurq91OrUbfjGKgoL9XzOq8/043XMfDLV7xpxVWXriU6ml/KjH8TuVxCVXjdP7lrZyn6d5c1dC/40Jgas9pK2aurWphYlRnBPxzCeX/MX4s2vV5fpX/D7ShW/wApRtqko/fUIxlofo9k/TPxOke0ja5tLar9ytKHynTb/wDWjY3LOirw+20SmoTtqSjLKVRRlSjh5Wynjy8QNIdunOauKy4fbtdxbv8AOOPSdZbadvsw3Xxz5I7dwaf5H5a+k0livVpxqasLPeV2o05PP3Iyi8P7vqaZ535XrcOup29Xdbypz8KtNt6ZfHwa8Gmbn7Tlr5boSh9VQs5fq6Ypftkiq5Dsy4zLjXDK9G+xUlqnRqS0xjqhKKlCWIpJSWdml9hPqcJ2D8AjbQvbuqvfp1J0FLyhRWqo4/F4/wBhn7NtJq2u5/ZdaEV5ZjDL/jic1yPVVfhN+6bTc61/jHnNycf2SiQcP2Qdolzf3txQuZKUZQlVorTFd0lNLu8xS1LTNbvL9z1Pr5Mo0LHjt5Ywt4J1o9/Tq596FOShJ0IrG0NTk9mvqrrhY197P9Fy4qmvsUKsn8G4R/fJHbuJcSS5vopNbQVGXxnQnJL45nEI/TtM7Ur6wvZ2lGnQ0xjCSnOM5SanFPopJLDyvkaX5h43WvbidzXadSpjOlaViMVGKS8NkjYftE2bjxCjVxtUt0v1oTnn9koGqzUagi5IilaEAVAZbegJgDBgUhQIACDO3ouc4wisynJRispZlJpLd7Ld+J625b5fnT4XTsLlwm1QlRm45cXGSccLPXCePkeRj9FcTS065Y8tTx8MZIzY33wjkTg/BpRub68hUq0/egqmmKUo76oUItynJeH1sbbZ3Nf9q3aK+JzjSoxlC1pPMVLaVWfTvJLwSTaS9W31wtfpAI3ByB2k2f0B8N4qpd0oOnGooykpUn0hJQ96Mo5wpJdEujW/5889ollGw/JfCoS7lx0SqOLilBvVKMVP3pSk85k0vrPq3tqMDDHoPlHtUsKHCaSqVf8AEUKKp9zplqnKC0wUXjGlpR3ztnc6r2R9pFG0ndq/qSirip3/AHijKS7157xOME2s5jjb7JqYFwxsapz7TlzAuJtS+jxnoSx7yo926WpR+Lc8dd8G0OZe1bhltSnWtqsLi4qQSjGClvjOjvJNLTGOpvS993seaiEwxujmnnO14hy8oVLiP0yHdaqctqk6sJKMpKK6qUXKWVtv4YOx8P5hoy5cTo3MI1re1hjE4qcK1BKUU4vfOqCwmt8+KZ50Awx6JoXNlzPw/u6ko0buks+GqlUxvOKbzKjLxX9UmfPynxG1uLGtwG/uKMa1FOgpRqRcKkU9VOdKb2lKD0+71WjddcefmhgYY33zDzLZcD4b+T7KtGtcyjJOUHGThOf161RptReH7seu0fBZOt9hnOtGzlVtLqcadKs1OE5PEI1MaZKcntFSio7vZafU1QBg9GWEOE8vQubiNxGrOu26dOMouehNuFKEYt+6m95vbp5I0lbcxTlxOF/VfvfSYVpteEVNNxXoorHwRwJC4N1+0Bd21zQs7ihcUarjOpDFOpCTcZxi9WE84Tppejl6mlUEUuNRCgBRhMFKIDLPqAMUMBDJAIVMhAQAKICgiYjAAxBgpC2AGGCAAAAAQQBcANSIUECKgAFioEyUqiLgABggA0QoABEKQAAGUCFIZqVSFyQupVIUFECKyGQYKTIDAKEMABgNADGS4yYLgAjQEClBBhlwA0+qIZYXmBgwCCBRCgEggZUGUQFRMksQIyhEiYYABVQoAINDAyCCMuAgipAAEaBgoKmAAJFEgAALgBMoywAAMAUhQYAYAMIMgEAaCAGAyKpAC0ABgmIYBUQtIAMEURcBgsAMIYKADKyAgEEALkiLgDLQwQFEMWigCMFDRBAVEGAGGAIMFwBgABDBCgYAmChglEAwVMYAAAFSIyplELkhQCQQSKkAAQyUZfMEwvMBWESogCMiEAGS6GLAAr6EICUVjyAKgVf1AIqMIAlBEAArHigDQIpASegw/AAB4Gcf6gCCS6EAKL4heABno/QAGlf/2Q==" width="200px" alt="Bewakoof">
+                        <p><b>Bewakoof</b><br>A Lifestyle Fashion Brand That Offers<br>Creative and Distinctive Fashion...</p>
+            </div>
+        </div>
+        <div class="store">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWUFONH42vQ3ZdFCCD4w3awZ4-XKWzpRhj4Q&s" alt="Flipkart">
+                    <p><b>Flipkart</b><br>Wide Range of Genuine Products,Easy<br>Returns,Cash on Delivery,Browse<br>Now...</p>
+        </div>
+    </div>
